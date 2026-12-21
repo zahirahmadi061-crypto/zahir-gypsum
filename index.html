@@ -24,6 +24,98 @@ section{padding:82px 0}.section-head{max-width:700px;margin-bottom:34px}.kicker{
 [dir="rtl"] body{text-align:right}[dir="rtl"] .experience{left:auto;right:-14px}[dir="rtl"] .checks span:before{margin-right:0;margin-left:8px}[dir="rtl"] .contact .phone{text-align:right}[dir="rtl"] .float-wa{right:auto;left:20px}
 @media(max-width:800px){.navlinks{gap:12px}.navlinks a{font-size:11px}.hero{min-height:590px}.services{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr;gap:30px}.about-visual{max-width:650px}.contactbox{display:block}.contact-actions{margin-top:22px}}
 @media(max-width:560px){.topline .container{justify-content:center}.nav{min-height:64px}.brand{font-size:14px}.navlinks{display:none}.navcta{padding:9px 11px;font-size:11px}.hero{min-height:580px;background-position:58% center}.hero-content{padding:80px 0}.hero p{font-size:15px}.trustline{gap:16px}.trustline strong{font-size:17px}section{padding:60px 0}.services{grid-template-columns:1fr}.service{min-height:0}.gallery{grid-template-columns:1fr 1fr;gap:10px}.work:nth-child(n){grid-column:span 1;min-height:175px}.work img{min-height:175px}.work figcaption{font-size:12px;padding:28px 10px 10px}.checks{grid-template-columns:1fr}.experience{left:10px!important;right:auto!important}.contact{padding:55px 0}.float-wa{bottom:14px;right:14px;padding:11px 14px}}
+
+/* Mobile-first refinements and softer, more readable light typography */
+:root{--soft-white:#f7f3e9;--text-on-dark:#e8e2d6}
+.hero{color:var(--soft-white)}
+.hero h1,.contact h2,.profile-copy h2{color:var(--soft-white);text-shadow:0 2px 18px #0005}
+.hero p,.contact p,.profile-copy p{color:var(--text-on-dark)}
+.navlinks a{color:#f0eadf}
+.brand{color:var(--soft-white)}
+.profile-section{padding:88px 0;background:linear-gradient(145deg,#111c23,#1d3039);color:var(--soft-white)}
+.profile-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:42px;align-items:center}
+.profile-photo{position:relative;overflow:hidden;border-radius:22px;border:1px solid #d7b47766;box-shadow:0 24px 70px #0005}
+.profile-photo img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.profile-tag{position:absolute;left:18px;bottom:18px;padding:10px 15px;border-radius:30px;background:#d7b477;color:#172027;font-weight:800;font-size:13px}
+.profile-copy h2{font-size:clamp(28px,4vw,44px);line-height:1.18;margin:12px 0 18px}
+.profile-copy p{line-height:1.95}
+.profile-points{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0}
+.profile-point{padding:14px;border:1px solid #ffffff2b;border-radius:12px;color:#eee8dc;background:#ffffff08}
+.profile-point b{display:block;color:#e6c88e;font-size:18px;margin-bottom:4px}
+.profile-cta{display:inline-flex;margin-top:8px}
+.section-head p,.service p,.about-copy p{color:#59676d}
+.service h3,.about-copy h2{color:#17252c}
+@media(max-width:800px){
+ .profile-grid{grid-template-columns:1fr;gap:26px}
+ .profile-section{padding:64px 0}
+ .profile-photo img{aspect-ratio:16/10}
+}
+@media(max-width:560px){
+ .topline{font-size:11px;padding:7px 0}
+ .topline .container{justify-content:center;text-align:center}
+ .nav{min-height:unset;padding:12px 0 9px;display:flex;flex-wrap:wrap;gap:10px}
+ .brand{font-size:14px;letter-spacing:1px}
+ .brand small{font-size:9px;letter-spacing:1.3px}
+ .navright{gap:7px}
+ .lang{padding:8px 10px;font-size:11px}
+ .navcta{padding:9px 12px;font-size:11px}
+ .navlinks{display:flex;order:3;width:100%;gap:0;overflow-x:auto;white-space:nowrap;scrollbar-width:none;padding:3px 0 5px;border-top:1px solid #ffffff20}
+ .navlinks::-webkit-scrollbar{display:none}
+ .navlinks a{flex:0 0 auto;font-size:12px;padding:8px 13px;color:#f5eee1}
+ .hero{min-height:unset;background-position:58% center}
+ .hero-content{padding:68px 0 62px}
+ .eyebrow{font-size:10px;letter-spacing:2px}
+ .hero h1{font-size:clamp(34px,9vw,46px);line-height:1.12;margin:14px 0}
+ .hero p{font-size:15px;line-height:1.85;color:#f1eee7}
+ .actions{display:grid;grid-template-columns:1fr;gap:10px;margin-top:22px}
+ .btn{width:100%;min-height:48px;padding:13px 15px;font-size:13px}
+ .trustline{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:27px}
+ .trustline>div{min-width:0}
+ .trustline strong{font-size:16px}
+ .trustline span{font-size:10px;line-height:1.5;display:block}
+ section{padding:54px 0}
+ .section-head{margin-bottom:25px}
+ .section-head h2{font-size:29px;line-height:1.25}
+ .section-head p{font-size:14px;line-height:1.8}
+ .services{grid-template-columns:1fr;gap:12px}
+ .service{padding:21px;border-radius:10px}
+ .service h3{font-size:17px}
+ .service p{font-size:14px;line-height:1.8}
+ .gallery{grid-template-columns:1fr 1fr;gap:9px}
+ .work:nth-child(n){grid-column:span 1;min-height:160px;border-radius:9px}
+ .work img{min-height:160px}
+ .work figcaption{font-size:11px;padding:25px 9px 9px}
+ .about{grid-template-columns:1fr;gap:25px}
+ .about-copy h2{font-size:29px}
+ .about-copy p{font-size:14px;line-height:1.9}
+ .checks{grid-template-columns:1fr 1fr;gap:12px}
+ .checks span{font-size:12px;line-height:1.6}
+ .experience{left:10px!important;right:auto!important;padding:12px 16px}
+ .experience b{font-size:27px}
+ .profile-section{padding:56px 0}
+ .profile-grid{gap:22px}
+ .profile-photo{border-radius:15px}
+ .profile-photo img{aspect-ratio:4/3}
+ .profile-tag{font-size:10px;left:10px;bottom:10px;padding:8px 11px}
+ .profile-copy h2{font-size:29px}
+ .profile-copy p{font-size:14px;line-height:1.9}
+ .profile-points{gap:9px;margin:19px 0}
+ .profile-point{padding:12px;font-size:12px}
+ .profile-point b{font-size:16px}
+ .contact{padding:52px 0}
+ .contact h2{font-size:29px;line-height:1.25}
+ .contact p{font-size:14px;line-height:1.8}
+ .contact .phone{font-size:25px}
+ .contact-actions{display:grid;grid-template-columns:1fr;gap:10px;margin-top:20px}
+ .location{font-size:12px;padding:15px 10px}
+ footer{font-size:11px;line-height:1.8;padding:18px 12px}
+ .float-wa{bottom:12px;right:12px;padding:11px 14px;font-size:12px;box-shadow:0 6px 22px #0004}
+ [dir="rtl"] .navlinks{direction:rtl}
+ [dir="rtl"] .profile-tag{left:auto;right:10px}
+ [dir="rtl"] .experience{right:10px!important;left:auto!important}
+ [dir="rtl"] .float-wa{right:auto;left:12px}
+}
+
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"DÜNYA ALÇIPAN DEKORASYON","alternateName":"ZAHIR GYPSUM","telephone":"+905378686176","address":{"@type":"PostalAddress","addressLocality":"Trabzon","addressCountry":"TR"},"areaServed":"Trabzon, Türkiye","description":"Alçıpan, asma tavan, LED aydınlatma ve iç dekorasyon hizmetleri."}</script>
 
